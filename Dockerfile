@@ -6,7 +6,7 @@ COPY files/httpd_check.go /tmp
 RUN go build /tmp/httpd_check.go
 
 ARG TARGETOS TARGETARCH TARGETVARIANT
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 LABEL maintainer="kusanagi@prime-strategy.co.jp"
 
 ENV PATH=/bin:/usr/bin:/usr/local/bin:/sbin:/usr/sbin
