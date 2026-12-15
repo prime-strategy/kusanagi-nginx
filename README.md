@@ -4,12 +4,12 @@ Nginx Web Server( for KUSANAGI Runs on Docker )
 
 # Versions (tags)
 
-- 1.30.8-r1
+- 1.30.9-r0
 
 # Image Content
 
 - Alpine:3.25.0
-- nginx-1.30.8
+- nginx-1.30.9
 - headers-more-nginx-module 0.42
 - lua-nginx-module 0.10.29
 - lua_resty_core_version 0.1.32

@@ -1,7 +1,7 @@
 #//----------------------------------------------------------------------------
 #// KUSANAGI RoD (kusanagi-nginx)
 #//----------------------------------------------------------------------------
-FROM --platform=$BUILDPLATFORM golang:1.26.11-alpine3.24 AS build-go
+FROM --platform=$BUILDPLATFORM golang:1.26.12-alpine3.25 AS build-go
 ARG TARGETOS TARGETARCH
 COPY files/httpd_check.go /tmp
 RUN GOOS=$TARGETOS GOARCH=$TARGETARCH go build /tmp/httpd_check.go
@@ -13,7 +13,7 @@ LABEL maintainer="kusanagi@prime-strategy.co.jp"
 
 ENV PATH=/bin:/usr/bin:/usr/local/bin:/sbin:/usr/sbin
 
-ENV NGINX_VERSION=1.30.8
+ENV NGINX_VERSION=1.30.9
 
 WORKDIR /tmp
 
